@@ -1,6 +1,7 @@
 package com.eps.escalade.ui.screens
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
@@ -103,6 +104,7 @@ fun ValidationTableScreen(
                                             .size(44.dp)
                                             .clip(CircleShape)
                                             .background(color.background)
+                                            .border(width = 2.dp, color = color.ring, shape = CircleShape)
                                             .clickable { request = CellRequest(student, skill) },
                                         contentAlignment = Alignment.Center
                                     ) {
@@ -174,6 +176,7 @@ private fun ColorPickerDialog(
                                     .weight(1f)
                                     .clip(RoundedCornerShape(12.dp))
                                     .background(color.background)
+                                    .border(width = 2.dp, color = color.ring, shape = RoundedCornerShape(12.dp))
                                     .clickable { onChoose(color) }
                                     .padding(vertical = 14.dp),
                                 horizontalAlignment = Alignment.CenterHorizontally
